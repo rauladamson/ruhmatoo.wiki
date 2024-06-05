@@ -1,7 +1,7 @@
 
 Praktikum | Teema(d) | Antud allikad | Kasutus(ed) projektis | Kommentaarid
 -- | -- | -- | -- | --
-Praks 12 (21.03) | Maven, projektid | https://github.com/Zukkari/maven-templatehttps://www.baeldung.com/maven-pluginhttps://javarevisited.blogspot.com/2016/08/top-10-maven-plugins-every-java-developer-know.html https://www.baeldung.com/maven-multi-module https://www.journaldev.com/33645/maven-commands-options-cheat-sheet https://www.eficode.com/blog/artifactory-nexus-proget |   | projekt on loodud Mavenit kasutades
+Praks 12 (21.03) | Maven, projektid | https://github.com/Zukkari/maven-templatehttps://www.baeldung.com/maven-plugin https://javarevisited.blogspot.com/2016/08/top-10-maven-plugins-every-java-developer-know.html https://www.baeldung.com/maven-multi-module https://www.journaldev.com/33645/maven-commands-options-cheat-sheet https://www.eficode.com/blog/artifactory-nexus-proget |   | projekt on loodud Mavenit kasutades
 Praks 13 (26.03) | Classpath, resource loading | https://github.com/mbakhoff/classpath-template |   | kasutasime esimese etapis
 Praks 15 (02.04 | Serialization, JSON, XML | https://github.com/Zukkari/java-serialization-template |   | kasutame infovahetuses
 Praks 16 (04.04) | Testing with JUnit; Mock objects, constructor injection | https://github.com/Zukkari/testing-template |   | testid
